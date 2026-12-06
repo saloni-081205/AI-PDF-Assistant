@@ -1,0 +1,37 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment variables and API keys
+.env
+.env.*
+
+# Allow example environment file
+!.env.example
+
+# Generated vector databases
+vector_db/
+**/vector_db/
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+ISL_Peoject_Report(v1)
