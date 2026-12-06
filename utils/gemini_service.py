@@ -78,9 +78,14 @@ def call_gemini(prompt):
 
 load_dotenv()
 
+# Read API key from Streamlit Cloud Secrets first
+# If unavailable, fall back to local .env
+API_KEY = None
+
 try:
     API_KEY = st.secrets["GEMINI_API_KEY"]
 except Exception:
+    pass
     API_KEY = os.getenv("GEMINI_API_KEY")
 
 MODEL_NAME = os.getenv(
